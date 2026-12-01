@@ -38,3 +38,18 @@ The safety commands
 
 ## git remote => Manage remote connections
 ## npm init (Node Package Manager initialization) => help you initialize Package.Json 
+
+
+
+Bash commands you could use them from your local
+## pwd =>Print working directory (gives you current url working directory path) 
+## mkdir (Make directory) => helps you to create new folder
+## CD (change directory) => allows you to move in to the folder
+## touch (update file timestamps) => helps you to create an empty file if the file does not exist
+## echo (Print text)=> helps you to print or write text in the file and it replace any existing file
+## mv (move) <fine-name> => when both names are in the same folder,it rename the file the old name comes first
+## chmod (change mode) => e.g chmod 776 <file-name>sets the file's permissions for the owner, group and others (file owner (Read, Write, Execute)7, files group (Read, Write, Execute)7, everyone (Read, Write)6)
+## rm -r (remove recursive) <file-name> => delete everything inside 
+## ls -l (list in long format) => show files and their permissions
+## cat (concatenate) 
+
